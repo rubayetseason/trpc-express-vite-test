@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { trpc } from "./utils/trpc";
 import App from "./App";
 import { httpBatchLink } from "@trpc/client";
+import "./index.css";
 
 const queryClient = new QueryClient();
 
