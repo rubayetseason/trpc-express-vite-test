@@ -11,3 +11,5 @@ export type Product = {
   categoryId: string;
   inStock: boolean;
 };
+
+export * from "./trpc";
